@@ -4,90 +4,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Microcodes Dashboard</title>
+    <title>Harsh Kumar - Task Showcase</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <a href="#" class="logo">Swamy Prasad</a>
+    <nav class="container navbar">
+        <a href="#" class="logo">Harsh Kumar<span style="color:var(--primary)">.</span></a>
         <div class="nav-links">
             <a href="#home">Home</a>
-            <a href="#projects">Projects</a>
+            <a href="#projects">Work</a>
+            <a href="mailto:kolliswami784@gmail.com">Contact</a>
         </div>
     </nav>
 
-    <!-- Main Content -->
-    <div class="container" id="home">
-        <!-- Hero Section -->
-        <div class="hero-section">
-            <div class="avatar">SP</div>
-            <h1 class="hero-title">Kollu Swamy Prasad</h1>
-            <p class="hero-subtitle">Full Stack Developer</p>
-        </div>
+    <main class="container" id="home">
+        <section class="hero">
+            <div class="avatar-wrapper">
+                <div class="avatar">HK</div>
+            </div>
+            <h1>
+                Building with
+                <span class="gradient-text">Passion</span>
+            </h1>
+            <p>Full Stack Developer creating interactive experiences and robust applications. Explore my collection of
+                micro-projects below.</p>
+        </section>
 
-        <h2 id="projects" style="border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; margin-top: 3rem;">My
-            Projects</h2>
+        <div class="section-title" id="projects">
+            <i class="fa-solid fa-layer-group" style="color:var(--accent)"></i>
+            Showcase
+        </div>
 
         <div class="task-grid">
-            <!-- New Core Apps -->
-            
-            <!-- Existing Microcodes -->
-            <a href="1forms.html" class="task-card" style="border-color: #dae90e; background: #f8fff0;">
-                <h3 style="color: #dae90e;">Forms</h3>
-                <p>Simple input form</p>
+            <a href="9taskmanager.html" class="card accent-purple">
+                <div class="card-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                <h3>Task Manager</h3>
+                <p>Advanced Kanban Board with priority management and local storage.</p>
             </a>
-            <a href="2bmi.html" class="task-card" style="border-color: #e9910e; background: #fff8f0;">
-                <h3 style="color: #e9910e;">BMI Calculator</h3>
-                <p>Calculate your BMI</p>
+
+            <a href="11weatherapp.html" class="card accent-blue">
+                <div class="card-icon"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+                <h3>Weather App</h3>
+                <p>Real-time weather conditions and forecasts.</p>
             </a>
-            <a href="3todolist.html" class="task-card" style="border-color: #78e90e; background: #f5fff0;">
-                <h3 style="color: #78e90e;">Todo List</h3>
-                <p>Simple List</p>
+
+            <a href="10quizapp.html" class="card accent-pink">
+                <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                <h3>Quiz App</h3>
+                <p>Interactive trivia game with score tracking.</p>
             </a>
-            <a href="4stopwatch.html" class="task-card" style="border-color: #0ee9a0; background: #f0fff8;">
-                <h3 style="color: #0ee9a0;">Stopwatch</h3>
-                <p>Timer functionality</p>
+
+            <a href="5bankmanagment.html" class="card accent-blue">
+                <div class="card-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <h3>Bank Management</h3>
+                <p>Virtual banking system for deposits and withdrawals.</p>
             </a>
-            <a href="5bankmanagment.html" class="task-card" style="border-color: #0e36e9; background: #f1f0ff;">
-                <h3 style="color: #0e36e9;">Bank Management</h3>
-                <p>Deposit & Withdraw</p>
-            </a>
-            <a href="6votemachean.html" class="task-card" style="border-color: #e90e0e; background: #fff0f0;">
-                <h3 style="color: #e90e0e;">Voting Machine</h3>
-                <p>Simple voting system</p>
-            </a>
-            <a href="7squarcalu.html" class="task-card" style="border-color: #e9da0e; background: #fffdf0;">
-                <h3 style="color:#dae90e ;">Square Calculator</h3>
-                <p>Math calculations</p>
-            </a>
-            <a href="8colorchange.html" class="task-card" style="border-color: #0ea5e9; background: #f0f9ff;">
+
+            <a href="8colorchange.html" class="card accent-orange">
+                <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
                 <h3>Color Switcher</h3>
-                <p>Interactive colors</p>
+                <p>Dynamic background color manipulation tool.</p>
             </a>
-            <a href="9taskmanager.html" class="task-card" style="border-color: #a855f7; background: #faf5ff;">
-                <h3 style="color: #a855f7;">Task Manager</h3>
-                <p>Advanced Kanban Board</p>
+
+            <a href="6votemachean.html" class="card accent-green">
+                <div class="card-icon"><i class="fa-solid fa-check-to-slot"></i></div>
+                <h3>Voting Machine</h3>
+                <p>Simple electronic voting system simulation.</p>
             </a>
-            <a href="10quizapp.html" class="task-card" style="border-color: #ec4899; background: #fff1f2;">
-                <h3 style="color: #ec4899;">Quiz App</h3>
-                <p>Interactive Trivia</p>
+
+            <a href="4stopwatch.html" class="card accent-green">
+                <div class="card-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                <h3>Stopwatch</h3>
+                <p>Precise timer with lap functionality.</p>
             </a>
-            <a href="11weatherapp.html" class="task-card" style="border-color: #0ea5e9; background: #f0f9ff;">
-                <h3 style="color: #0ea5e9;">Weather App</h3>
-                <p>Real-time Conditions</p>
+
+            <a href="3todolist.html" class="card accent-green">
+                <div class="card-icon"><i class="fa-solid fa-list-ul"></i></div>
+                <h3>Todo List</h3>
+                <p>Classic task tracking application.</p>
+            </a>
+
+            <a href="2bmi.html" class="card accent-orange">
+                <div class="card-icon"><i class="fa-solid fa-weight-scale"></i></div>
+                <h3>BMI Calculator</h3>
+                <p>Health metric calculator utility.</p>
+            </a>
+
+            <a href="1forms.html" class="card accent-purple">
+                <div class="card-icon"><i class="fa-solid fa-file-pen"></i></div>
+                <h3>Simple Forms</h3>
+                <p>Basic input validation and form handling.</p>
+            </a>
+
+            <a href="7squarcalu.html" class="card accent-orange">
+                <div class="card-icon"><i class="fa-solid fa-calculator"></i></div>
+                <h3>Square Calculator</h3>
+                <p>Mathematical utility for geometric calculations.</p>
             </a>
         </div>
-    </div>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 Kollu Swamy Prasad. All rights reserved.</p>
-        <div class="social-links">
-            <a href="https://github.com/swamyprasad9525" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/kollu-swamy-prasad-219ba3297/" target="_blank">LinkedIn</a>
-            <a href="mailto:kolliswami784@gmail.com" target="_blank">Email</a>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Harsh Kumar. All rights reserved.</p>
+            <div class="socials">
+                <a href="https://github.com/workharsh99/Task_Manger.git" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/harsh-kumar-265b40296/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:hk5760916@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
         </div>
     </footer>
 </body>
